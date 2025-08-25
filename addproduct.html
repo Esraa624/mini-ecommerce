@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add product - Mini E-Commerce</title>
+
+    <link rel="stylesheet" href="bootstrap.min.css">
+    
+    
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm fixed-top ">
+  <div class="container">
+   
+    <a class="navbar-brand fw-bold" href="product.html">MyShop</a>
+
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+      aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    
+    <div class="collapse navbar-collapse " id="mainNavbar">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link  " href="product.html">Product</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="addproduct.html">Add Product</a></li>
+      </ul>
+
+      
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item me-3">
+          <a class="nav-link position-relative" href="cart.html">
+           <i class="fa-solid fa-cart-shopping   text-success"></i>
+            
+              
+            
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="btn btn-outline-primary" href="index.html">Logout</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    </header>
+
+
+    <main style="padding-top:80px;">
+  <section class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <h2 class="text-center mb-4 text-success">Add New Product</h2>
+        <form id="addProductForm">
+          <div class="mb-3">
+            <label for="productName" class="form-label">Product Name</label>
+            <input type="text" id="productName" class="form-control" placeholder="Enter product name">
+          </div>
+          <div class="mb-3">
+            <label for="productPrice" class="form-label">Price</label>
+            <input type="number" id="productPrice" class="form-control" placeholder="Enter price">
+          </div>
+          <div class="mb-3">
+            <label for="productImage" class="form-label">Image URL</label>
+            <input type="text" id="productImage" class="form-control" placeholder="Enter image URL">
+          </div>
+          <button type="submit" class="btn btn-success w-100">Add Product</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+     <script src="bootstrap.min.js"></script>
+     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="addproduct.js"></script>
+     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+    
+</body>
+</html>
